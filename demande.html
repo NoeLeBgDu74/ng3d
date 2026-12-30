@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="./icone.svg"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NG3D : demander un devis d'impression 3D</title><meta name="description" content="Décrivez votre idée ou votre fichier 3D. NG3D étudie votre projet et vous répond avec un devis sans engagement."><link rel="stylesheet" href="./base.css"><link rel="stylesheet" href="./client.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" id="brand" href="./" style="color:#fff;text-decoration:none"><img src="./ng3d-blanc.svg" alt="NG3D"></a></div></header>
+<section class="lead"><div class="wrap"><h1>Votre idée, en objet réel.</h1><p>Décrivez ce que vous imaginez, ou la pièce dont vous avez déjà le fichier. Nous étudions chaque projet à la main, puis vous recevez un devis sans engagement.</p></div></section>
+<main><div class="wrap"><form class="ask" id="form" data-a="bW9jLmxpYW1nQDIxMDJmdmVvbg==">
+<fieldset><legend>Votre projet</legend><div class="kinds">
+<label><input type="radio" name="Projet" data-k="fichier" value="Fichier 3D à imprimer">J'ai un fichier 3D<span>STL, 3MF ou OBJ à imprimer</span></label>
+<label><input type="radio" name="Projet" data-k="creation" value="Modèle à créer" checked>J'ai une idée<span>Nous créons le modèle 3D</span></label>
+<label><input type="radio" name="Projet" data-k="perso" value="Objet à personnaliser">Je personnalise<span>Un objet existant à adapter</span></label></div></fieldset>
+<label>Description<textarea name="Description" maxlength="1200" required placeholder="Forme, usage, nombre d'exemplaires, détails importants"></textarea></label>
+<div class="two"><label>Dimensions approximatives<input name="Dimensions" maxlength="200" placeholder="12 x 8 x 5 cm"></label><label>Couleur souhaitée<input name="Couleur" maxlength="100" placeholder="Noir mat"></label></div>
+<p class="hint">Un fichier 3D, une photo ou un croquis ? Dites-le dans la description. Vous le joindrez à votre mail.</p>
+<div class="two"><label>Votre nom<input name="Nom" maxlength="100" autocomplete="name" required></label></div>
+<label class="trap" aria-hidden="true">Site<input name="botcheck" tabindex="-1" autocomplete="off"></label>
+<p class="hint">Vos informations servent uniquement à traiter votre demande. Vous pouvez demander leur suppression à tout moment. Votre adresse ne sera demandée qu'après acceptation du devis. <a href="./mentions.html">En savoir plus</a></p>
+<p class="err" id="err" role="alert"></p><div><button class="btn">Préparer mon mail</button></div></form><section id="pret" hidden tabindex="-1" style="display:none;gap:16px;justify-items:start;margin-top:32px"><h2>Il reste à l'envoyer.</h2><p>Votre messagerie s'ouvre avec la demande déjà écrite. Ajoutez votre fichier ou votre photo si vous en avez un, puis appuyez sur Envoyer.</p><p>Rien ne s'est ouvert ? Copiez la demande et envoyez-la à <b id="adr" style="overflow-wrap:anywhere"></b>.</p><button type="button" class="btn" id="copie">Copier la demande</button><p id="etat" role="status"></p></section></div></main>
+<script type="module" src="./envoi.js"></script></body></html>
