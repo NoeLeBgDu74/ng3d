@@ -1,0 +1,36 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NG3D : modélisation et impression 3D sur commande</title><meta name="description" content="NG3D dessine et imprime vos pièces en 3D : fichier fourni, création sur mesure ou objet personnalisé. Devis gratuit, étudié par une vraie personne."><meta name="robots" content="noindex"><link rel="icon" href="data:,"><meta property="og:title" content="NG3D : modélisation et impression 3D"><meta property="og:description" content="Votre idée, en objet réel. Ouverture des commandes bientôt."><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta name="theme-color" content="#0b0c0d"><link rel="preload" href="./fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./base.css"><link rel="stylesheet" href="./vitrine.css"></head><body>
+<header class="bar"><a class="brand" href="./">NG3D</a><nav aria-label="Principal"><a href="#exemples">Exemples</a><a href="#atelier">En cours</a><a href="#etapes">Déroulement</a><a href="#questions">Questions</a></nav><a class="btn light" href="#exemples">Voir les exemples</a></header>
+<main>
+<section class="hero"><div class="stage" id="hero" aria-hidden="true"></div>
+<div class="say"><h1>Votre idée, en objet réel.</h1><p>Nous dessinons et imprimons vos pièces en 3D, à l'unité ou en petite série. Les commandes ouvrent bientôt.</p><div class="row"><a class="btn light" href="#exemples">Voir les exemples</a><a class="btn ghost" href="#etapes">Comment ça marchera</a></div></div>
+<p class="caption"><span>Exemple : vase torsadé</span><span id="layer"></span></p></section>
+
+<section class="ways"><h2>Trois façons de commencer</h2><div class="cols">
+<article><h3>Vous avez un fichier</h3><p>STL, 3MF ou OBJ. Nous le vérifions avant d'imprimer.</p></article>
+<article><h3>Vous avez une idée</h3><p>Une description ou un croquis suffit. Nous créons le modèle 3D.</p></article>
+<article><h3>Vous avez un objet</h3><p>Nous l'adaptons : une taille, une gravure, une pièce à refaire.</p></article></div></section>
+
+<section class="models" id="exemples"><div class="stage" id="show"></div><div class="side"><h2>Ce que nous pouvons faire</h2><p>Quatre exemples dessinés pour vous donner des idées. Le vôtre sera fait à vos mesures.</p><div class="pick" role="group" aria-label="Choisir un exemple">
+<button data-m="vase" aria-pressed="true"><b>Décoration</b><span>Un vase torsadé, à la taille et à la couleur de votre pièce</span></button>
+<button data-m="engrenage" aria-pressed="false"><b>Pièce de remplacement</b><span>Un engrenage cassé, redessiné d'après l'original</span></button>
+<button data-m="support" aria-pressed="false"><b>Objet du quotidien</b><span>Un support de téléphone, avec le passage du câble</span></button>
+<button data-m="plaque" aria-pressed="false"><b>Personnalisation</b><span>Une plaque en deux couleurs, à votre nom</span></button></div><p class="dims" id="dims"></p></div></section>
+
+<section class="now" id="atelier"><div><h2>En cours à l'atelier</h2><p>Nos propres projets, encore en développement.</p></div><article><h3>Un volant de bureau pour manette</h3><p>On y pose sa manette Xbox, et elle se conduit comme un vrai volant. Les palettes tournent avec lui et des élastiques le ramènent au centre. Tout est mécanique : rien à brancher.</p><p>Nous préparons les essais sur table. Un pédalier est prévu ensuite.</p></article></section>
+
+<section class="steps" id="etapes"><h2>De la demande au colis</h2><ol>
+<li><i data-n="2"></i><h3>Vous expliquez</h3><p>Votre projet, ses dimensions, sa couleur. Deux minutes suffisent.</p></li>
+<li><i data-n="4"></i><h3>Nous étudions</h3><p>Une personne vérifie la faisabilité et prépare un devis détaillé, gratuit.</p></li>
+<li><i data-n="6"></i><h3>Vous décidez</h3><p>Rien n'est lancé sans votre accord. Le paiement vient après.</p></li>
+<li><i data-n="9"></i><h3>Nous fabriquons</h3><p>Vous suivez l'avancement jusqu'à l'expédition ou la remise en main propre.</p></li></ol></section>
+
+<section class="faq" id="questions"><h2>Questions fréquentes</h2><div>
+<details><summary>Combien ça coûte ?</summary><p>Le prix dépend de la taille, de la matière et du travail de modélisation. Chaque devis détaille ces postes séparément. Il est gratuit et sans engagement.</p></details>
+<details><summary>Quelle taille maximale ?</summary><p>Une pièce d'un seul tenant tient dans <span id="bed">256 x 256 x 256</span> mm. Au-delà, elle peut parfois être imprimée en plusieurs parties à assembler : nous vous le dirons dans le devis.</p></details>
+<details><summary>Quels fichiers pourrai-je envoyer ?</summary><p>STL, 3MF ou OBJ pour les modèles 3D. Une photo, un croquis ou un PDF aident aussi. La limite est de 100 Mo par fichier.</p></details>
+<details><summary>Quel est le délai ?</summary><p>Il dépend de la pièce et des commandes en cours. Nous vous l'indiquons au moment du devis.</p></details>
+<details><summary>Pouvez-vous reproduire un logo ou un personnage de marque ?</summary><p>Seulement si vous avez le droit de l'utiliser. Sinon, nous pouvons vous proposer un dessin original.</p></details>
+<details><summary>Que deviennent mes informations ?</summary><p>Ce site n'en collecte aucune pour l'instant. À l'ouverture, elles serviront uniquement à traiter votre demande, et vous pourrez en demander la suppression.</p></details></div></section>
+<section class="end"><h2>Les commandes ouvrent bientôt.</h2><a class="btn light" href="#exemples">Revoir les exemples</a></section>
+</main><footer><span class="brand">NG3D</span><p id="legal">NewGen 3D Studio</p><a href="./mentions.html">Mentions légales et confidentialité</a></footer>
+<script type="module" src="./vitrine.js"></script></body></html>
