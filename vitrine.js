@@ -49,9 +49,9 @@ async function hero() {
   const head = new THREE.Mesh(new THREE.ConeGeometry(5, 13, 24), new THREE.MeshStandardMaterial({ color: 0xcfd4d7, metalness: .8, roughness: .3 })); head.rotation.x = Math.PI; s.add(head);
   const total = Math.round(m.h / .2), label = $('#layer');
   function size() {
-    const w = el.clientWidth, h = el.clientHeight, wide = w > 820; r.setSize(w, h); cam.aspect = w / h;
+    const w = el.clientWidth, h = el.clientHeight, wide = w > 1000; r.setSize(w, h); cam.aspect = w / h;
     const dist = wide ? 640 : 860; cam.position.set(0, 190, dist); cam.lookAt(0, wide ? 100 : 28, 0);
-    cam.setViewOffset(w, h, wide ? -w * .23 : 0, 0, w, h); cam.updateProjectionMatrix();
+    cam.setViewOffset(w, h, wide ? -w * (w / h < 1.5 ? .27 : .23) : 0, 0, w, h); cam.updateProjectionMatrix();
   }
   new ResizeObserver(size).observe(el); size();
   const T = 9000, V = {}; let t = calm ? T + 3000 : 0, last = performance.now(), done = false;

@@ -23,6 +23,7 @@ label.tick input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:va
 .hint{color:var(--steel-d);font-size:13.5px}
 .err{color:var(--alert);font-weight:560}
 .brand{font-stretch:125%;font-weight:760;font-size:24px;letter-spacing:-.03em;line-height:1}
+.brand img[src*="ng3d-"]{width:118px}
 .brand img{display:block;max-height:52px;max-width:170px;object-fit:contain}
 ::file-selector-button{font:inherit;font-weight:580;font-size:14px;margin-right:12px;padding:6px 14px;border:1px solid var(--ink);border-radius:3px;background:#fff;color:var(--ink);cursor:pointer}
 ::file-selector-button:hover{background:var(--bench)}
